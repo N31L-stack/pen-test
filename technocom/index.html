@@ -1,0 +1,1928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Technocom Electronics Engineering Services - Corporate Portal</title>
+  <style>
+    /* Classic Late-2000s / Early-2010s Web 2.0 Reset & Typography */
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffffff;
+      color: #333333;
+      font-family: Arial, Tahoma, Verdana, sans-serif;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+    a {
+      color: #004b91;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    a:hover {
+      color: #d96b14;
+    }
+
+    /* Centered 980px Container */
+    .page-wrapper {
+      width: 980px;
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 0 10px;
+    }
+
+    /* Top Header & Utility Links */
+    .top-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      padding: 12px 0 6px 0;
+    }
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+    .brand-logo-svg {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+    .brand-text-wrap {
+      display: flex;
+      flex-direction: column;
+    }
+    .brand-name {
+      font-family: Tahoma, Arial, sans-serif;
+      font-size: 24px;
+      font-weight: bold;
+      letter-spacing: -0.5px;
+      color: #1f3c68;
+      line-height: 1;
+    }
+    .brand-name span {
+      color: #d96b14;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: #555555;
+      margin-top: 2px;
+    }
+    .utility-links {
+      font-size: 11px;
+      color: #666666;
+      padding-bottom: 4px;
+    }
+    .utility-links a {
+      margin: 0 5px;
+    }
+
+    /* Rounded Top Navigation Tabs */
+    .nav-tabs-row {
+      display: flex;
+      justify-content: flex-start;
+      padding-left: 145px;
+      margin-bottom: -1px;
+      position: relative;
+      z-index: 2;
+      flex-wrap: wrap;
+    }
+    .top-tab {
+      background: linear-gradient(to bottom, #ffffff 0%, #eef4fa 100%);
+      border: 1px solid #8eb4d9;
+      border-bottom: 1px solid #0c6bb8;
+      border-radius: 6px 6px 0 0;
+      padding: 6px 13px;
+      margin-right: 3px;
+      font-size: 12px;
+      font-weight: bold;
+      color: #003366;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .top-tab:hover {
+      background: linear-gradient(to bottom, #ffffff 0%, #dcebf7 100%);
+      color: #004b91;
+    }
+    .top-tab.active {
+      background: linear-gradient(to bottom, #ffffff 0%, #ffffff 70%, #e4eff9 100%);
+      border-top: 2px solid #d96b14;
+      border-bottom: 1px solid #ffffff;
+      color: #000000;
+    }
+
+    /* Glossy Royal-Blue Sub-Bar */
+    .blue-sub-bar {
+      background: linear-gradient(to bottom, #1682d6 0%, #0c6bb8 50%, #074e8c 100%);
+      border: 1px solid #064275;
+      border-radius: 5px;
+      padding: 6px 12px;
+      color: #ffffff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.15);
+    }
+    .blue-bar-tagline {
+      font-size: 11px;
+      color: #e6f2fc;
+      font-weight: bold;
+    }
+    .blue-bar-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .user-greeting {
+      font-size: 11px;
+      color: #ffffff;
+    }
+    .user-greeting a {
+      color: #bfe0ff;
+      font-weight: bold;
+    }
+    .user-greeting a:hover {
+      color: #ffffff;
+    }
+    .search-box-group {
+      display: flex;
+      align-items: center;
+      background-color: #ffffff;
+      border: 1px solid #053661;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .search-select {
+      border: none;
+      border-right: 1px solid #cccccc;
+      background: linear-gradient(to bottom, #f7f7f7 0%, #e4e4e4 100%);
+      font-size: 11px;
+      color: #333333;
+      padding: 3px 5px;
+      outline: none;
+    }
+    .search-input {
+      border: none;
+      padding: 3px 7px;
+      font-size: 11px;
+      width: 155px;
+      color: #222222;
+      outline: none;
+    }
+    .search-btn {
+      background: linear-gradient(to bottom, #4a4a4a 0%, #1f1f1f 100%);
+      border: none;
+      color: #ffffff;
+      padding: 3px 8px;
+      font-size: 11px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .search-btn:hover {
+      background: #000000;
+    }
+
+    /* Breadcrumb & Company Sub-header */
+    .breadcrumb-area {
+      padding: 10px 4px 10px 4px;
+    }
+    .breadcrumb-line {
+      font-size: 13px;
+      color: #333333;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+    .breadcrumb-orange {
+      color: #d96b14;
+      font-weight: bold;
+    }
+    .breadcrumb-title {
+      font-weight: bold;
+      font-size: 14px;
+      color: #111111;
+    }
+    .meta-subline {
+      font-size: 11px;
+      color: #444444;
+      margin: 2px 0 3px 18px;
+    }
+    .return-link-line {
+      margin-left: 18px;
+      font-size: 11px;
+    }
+
+    /* 5-Column Horizontal Workflow / Service Pipeline Ribbon */
+    .workflow-ribbon {
+      display: flex;
+      width: 100%;
+      margin-bottom: 0;
+      border-top: 1px solid #b5b0a1;
+      border-bottom: 1px solid #b5b0a1;
+      border-left: 1px solid #b5b0a1;
+    }
+    .wf-step {
+      flex: 1 1 0;
+      padding: 9px 10px 8px 14px;
+      border-right: 1px solid #b5b0a1;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 158px;
+    }
+    /* Completed/Tan Boxes (1-3) vs Active Cream Boxes (4-5) */
+    .wf-step.tan {
+      background: linear-gradient(to bottom, #e5dec9 0%, #d8d0b8 100%);
+    }
+    .wf-step.cream {
+      background: linear-gradient(to bottom, #fdfcf7 0%, #f3efe2 100%);
+    }
+    /* Chevron notch effect between boxes */
+    .wf-step:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      top: 10px;
+      right: -8px;
+      width: 0;
+      height: 0;
+      border-top: 8px solid transparent;
+      border-bottom: 8px solid transparent;
+      border-left: 8px solid #b5b0a1;
+      z-index: 3;
+    }
+    .wf-step.tan:not(:last-child)::before {
+      content: "";
+      position: absolute;
+      top: 11px;
+      right: -7px;
+      width: 0;
+      height: 0;
+      border-top: 7px solid transparent;
+      border-bottom: 7px solid transparent;
+      border-left: 7px solid #dfd8c2;
+      z-index: 4;
+    }
+    .wf-step.cream:not(:last-child)::before {
+      content: "";
+      position: absolute;
+      top: 11px;
+      right: -7px;
+      width: 0;
+      height: 0;
+      border-top: 7px solid transparent;
+      border-bottom: 7px solid transparent;
+      border-left: 7px solid #f8f6ed;
+      z-index: 4;
+    }
+    .wf-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 7px;
+      gap: 4px;
+    }
+    .wf-title {
+      font-weight: bold;
+      font-size: 12px;
+      color: #111111;
+    }
+    .whats-this {
+      font-size: 10px;
+      color: #004b91;
+      white-space: nowrap;
+    }
+    .wf-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .wf-list li {
+      margin-bottom: 4px;
+      font-size: 11px;
+      display: flex;
+      align-items: flex-start;
+      gap: 5px;
+      line-height: 1.3;
+    }
+    .wf-footer {
+      margin-top: 8px;
+      padding-top: 4px;
+      font-size: 10.5px;
+    }
+
+    /* Status Icons (Classic Crisp CSS Badges) */
+    .ico {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 13px;
+      height: 13px;
+      font-size: 10px;
+      font-weight: bold;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .ico-check {
+      color: #2e8b22;
+    }
+    .ico-stop {
+      background-color: #cc2222;
+      color: #ffffff;
+      border-radius: 50%;
+      font-size: 9px;
+      line-height: 1;
+    }
+    .ico-warn {
+      color: #d98200;
+    }
+    .ico-clock {
+      color: #0c6bb8;
+    }
+    .ico-arrow {
+      color: #004b91;
+    }
+
+    /* Main Lower Content Band (Light Blue-Gray Gradient Fade like CreateSpace) */
+    .lower-body-band {
+      background: linear-gradient(to bottom, #dce7f2 0%, #eef4fa 130px, #ffffff 280px);
+      border-top: 1px solid #c2d4e6;
+      padding: 16px 12px 24px 12px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    /* Left Sidebar (210px) */
+    .left-sidebar {
+      width: 210px;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .sidebar-support-link {
+      font-size: 12px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .sidebar-box {
+      background-color: #ffffff;
+      border: 1px solid #99b8d9;
+      border-radius: 5px;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.06);
+    }
+    .sidebar-box-header {
+      background: linear-gradient(to bottom, #eef5fc 0%, #d4e4f4 100%);
+      border-bottom: 1px solid #99b8d9;
+      padding: 5px 9px;
+      font-weight: bold;
+      font-size: 11.5px;
+      color: #1a3b5c;
+    }
+    .sidebar-box-body {
+      padding: 8px 9px;
+      font-size: 11px;
+      color: #333333;
+    }
+    .legend-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .legend-list li {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+      font-size: 11px;
+    }
+    .office-info-block p {
+      margin: 0 0 7px 0;
+      line-height: 1.35;
+      font-size: 10.5px;
+    }
+    .office-info-block strong {
+      color: #003366;
+    }
+
+    /* Right Main Content Area */
+    .main-content {
+      flex: 1 1 0;
+      min-width: 0;
+    }
+    .orange-heading {
+      color: #d96b14;
+      font-size: 15px;
+      font-weight: bold;
+      margin: 0 0 8px 0;
+      padding-bottom: 4px;
+      border-bottom: 1px solid #d9e2ec;
+    }
+    .sub-orange-heading {
+      color: #d96b14;
+      font-size: 13px;
+      font-weight: bold;
+      margin: 14px 0 6px 0;
+    }
+
+    /* Company Summary Top Card (Brochure Badge + Overview) */
+    .summary-split {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 14px;
+      align-items: flex-start;
+    }
+    .brochure-card {
+      width: 175px;
+      flex-shrink: 0;
+      border: 1px solid #b8c9da;
+      background: linear-gradient(to bottom, #0b2d56 0%, #144885 55%, #eef5fc 55%, #ffffff 100%);
+      padding: 10px 8px;
+      text-align: center;
+      box-shadow: 1px 1px 3px rgba(0,0,0,0.12);
+    }
+    .brochure-card-top {
+      color: #ffffff;
+      padding-bottom: 12px;
+    }
+    .brochure-card-title {
+      font-weight: bold;
+      font-size: 12px;
+      letter-spacing: 0.3px;
+    }
+    .brochure-card-sub {
+      font-size: 9.5px;
+      color: #bfe0ff;
+      margin-top: 2px;
+    }
+    .brochure-card-bottom {
+      padding-top: 10px;
+      font-size: 10px;
+      color: #222222;
+    }
+    .brochure-motto {
+      font-style: italic;
+      font-weight: bold;
+      color: #d96b14;
+      margin-bottom: 6px;
+      font-size: 10px;
+    }
+    .summary-details {
+      flex: 1 1 0;
+    }
+    .summary-details p {
+      margin: 0 0 8px 0;
+      text-align: justify;
+    }
+    .inquiry-panel {
+      border: 1px solid #99b3cc;
+      background-color: #f7fafd;
+      padding: 12px;
+      margin: 12px 0 14px 0;
+    }
+    .inquiry-panel p {
+      margin: 0 0 10px 0;
+    }
+    .inquiry-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 12px;
+    }
+    .inquiry-field {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .inquiry-field-full {
+      grid-column: 1 / -1;
+    }
+    .inquiry-field label {
+      font-weight: bold;
+      color: #333333;
+    }
+    .inquiry-field input:not([type="checkbox"]),
+    .inquiry-field select,
+    .inquiry-field textarea {
+      width: 100%;
+      border: 1px solid #888888;
+      border-radius: 2px;
+      padding: 6px 7px;
+      font: inherit;
+      background-color: #ffffff;
+    }
+    .inquiry-field textarea {
+      min-height: 64px;
+      resize: vertical;
+    }
+    .inquiry-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+      font-size: 11px;
+    }
+    .inquiry-consent input {
+      margin: 2px 0 0 0;
+    }
+    .inquiry-feedback {
+      display: block;
+      min-height: 16px;
+      margin-top: 7px;
+      font-weight: bold;
+    }
+    @media (max-width: 520px) {
+      .inquiry-grid {
+        grid-template-columns: 1fr;
+      }
+      .inquiry-field-full {
+        grid-column: auto;
+      }
+    }
+
+    /* Classic Web 2.0 Data Tables */
+    .classic-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 14px;
+      font-size: 11.5px;
+      background-color: #ffffff;
+    }
+    .classic-table th {
+      background: linear-gradient(to bottom, #eef4fa 0%, #d8e6f3 100%);
+      border: 1px solid #b5c9dd;
+      color: #003366;
+      font-weight: bold;
+      text-align: left;
+      padding: 6px 8px;
+    }
+    .classic-table td {
+      border: 1px solid #cccccc;
+      padding: 6px 8px;
+      vertical-align: top;
+    }
+    .classic-table tr:nth-child(even) td {
+      background-color: #f9fbfd;
+    }
+
+    /* Filter Bar for Client Roster */
+    .table-toolbar {
+      background-color: #f2f6fa;
+      border: 1px solid #c5d6e6;
+      padding: 6px 8px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 11px;
+    }
+    .table-toolbar input,
+    .table-toolbar select {
+      border: 1px solid #999999;
+      padding: 2px 6px;
+      font-size: 11px;
+      background-color: #ffffff;
+    }
+
+    /* Legacy HTTP Login Box & Operations Records View */
+    .login-panel-box {
+      border: 1px solid #99b3cc;
+      background-color: #f7fafd;
+      padding: 14px;
+      max-width: 440px;
+      margin: 8px 0 14px 0;
+    }
+    .login-panel-box h4 {
+      margin: 0 0 8px 0;
+      color: #003366;
+      font-size: 13px;
+      border-bottom: 1px solid #cccccc;
+      padding-bottom: 4px;
+    }
+    .form-row {
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+    }
+    .form-row label {
+      width: 110px;
+      font-weight: bold;
+      font-size: 11.5px;
+      color: #333333;
+    }
+    .form-row input[type="text"],
+    .form-row input[type="password"] {
+      flex: 1;
+      border: 1px solid #888888;
+      padding: 4px 6px;
+      font-size: 12px;
+      background-color: #ffffff;
+    }
+    .classic-btn {
+      background: linear-gradient(to bottom, #f9f9f9 0%, #dcdcdc 100%);
+      border: 1px solid #888888;
+      border-radius: 3px;
+      padding: 4px 12px;
+      font-size: 11.5px;
+      font-weight: bold;
+      color: #222222;
+      cursor: pointer;
+    }
+    .classic-btn:hover {
+      background: linear-gradient(to bottom, #ffffff 0%, #cfcfcf 100%);
+      border-color: #555555;
+    }
+    .classic-btn-blue {
+      background: linear-gradient(to bottom, #1b85db 0%, #0a5ea8 100%);
+      border: 1px solid #064275;
+      color: #ffffff;
+    }
+    .classic-btn-blue:hover {
+      background: linear-gradient(to bottom, #2392ec 0%, #0c6bb8 100%);
+    }
+
+    /* Info Popup Tooltip Box ("What's This?") */
+    .whats-this-banner {
+      display: none;
+      background-color: #ffffe1;
+      border: 1px solid #ccaa55;
+      padding: 7px 10px;
+      margin: 8px 0;
+      font-size: 11px;
+      color: #333333;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    /* Search Highlight */
+    .search-hit {
+      background-color: #fff2a8;
+      border-bottom: 1px solid #d96b14;
+      padding: 0 2px;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid #cccccc;
+      padding: 10px 4px 20px 4px;
+      font-size: 10.5px;
+      color: #666666;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* Responsive Adjustments for Mobile/Tablet */
+    @media (max-width: 780px) {
+      .nav-tabs-row {
+        padding-left: 0;
+      }
+      .workflow-ribbon {
+        flex-direction: column;
+      }
+      .wf-step {
+        min-height: auto;
+      }
+      .wf-step::before,
+      .wf-step::after {
+        display: none;
+      }
+      .lower-body-band {
+        flex-direction: column;
+      }
+      .left-sidebar {
+        width: 100%;
+      }
+      .summary-split {
+        flex-direction: column;
+      }
+      .brochure-card {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrapper">
+    <!-- TOP HEADER & UTILITY BAR -->
+    <div class="top-header">
+      <a class="brand-box" onclick="switchTab('overview')">
+        <!-- Classic Atom / Telecom Emblem SVG -->
+        <svg class="brand-logo-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="atomBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#3b82f6" />
+              <stop offset="100%" stop-color="#c02669" />
+            </linearGradient>
+          </defs>
+          <circle cx="24" cy="24" r="22" fill="url(#atomBg)" />
+          <ellipse cx="24" cy="24" rx="16" ry="6.5" fill="none" stroke="#ffffff" stroke-width="1.5" transform="rotate(-25 24 24)" />
+          <ellipse cx="24" cy="24" rx="16" ry="6.5" fill="none" stroke="#ffffff" stroke-width="1.5" transform="rotate(35 24 24)" />
+          <ellipse cx="24" cy="24" rx="16" ry="6.5" fill="none" stroke="#ffffff" stroke-width="1.5" transform="rotate(90 24 24)" />
+          <circle cx="24" cy="24" r="2.5" fill="#ffffff" />
+        </svg>
+        <div class="brand-text-wrap">
+          <div class="brand-name">techno<span>com</span></div>
+          <div class="brand-sub">Electronics Engineering Services</div>
+        </div>
+      </a>
+
+      <div class="utility-links">
+        <a onclick="switchTab('overview')">Company Profile</a> |
+        <a onclick="switchTab('telecom')">Product Line</a> |
+        <a onclick="switchTab('clients')">Valued Clients</a> |
+        <a onclick="switchTab('portal')">Staff Login</a>
+      </div>
+    </div>
+
+    <!-- ROUNDED WHITE TOP NAVIGATION TABS -->
+    <div class="nav-tabs-row" id="main-tabs">
+      <a class="top-tab active" data-tab="overview" onclick="switchTab('overview')">Home &amp; Overview</a>
+      <a class="top-tab" data-tab="telecom" onclick="switchTab('telecom')">PABX &amp; Telecom</a>
+      <a class="top-tab" data-tab="cctv" onclick="switchTab('cctv')">IP-CCTV &amp; Security</a>
+      <a class="top-tab" data-tab="alarm" onclick="switchTab('alarm')">Fire &amp; Burglar Alarm</a>
+      <a class="top-tab" data-tab="audio" onclick="switchTab('audio')">Audio &amp; Paging</a>
+      <a class="top-tab" data-tab="portal" onclick="switchTab('portal')">Operations Portal</a>
+    </div>
+
+    <!-- GLOSSY ROYAL-BLUE SUB-BAR -->
+    <div class="blue-sub-bar">
+      <div class="blue-bar-tagline">Your Telecoms and Security Systems Provider</div>
+      <div class="blue-bar-right">
+        <span class="user-greeting" id="user-greeting-bar">
+          Welcome, Guest | [<a onclick="switchTab('portal')">Staff Login</a>]
+        </span>
+        <form class="search-box-group" onsubmit="executeSiteSearch(event)">
+          <select id="global-search-scope" class="search-select" aria-label="Search Scope">
+            <option value="all">All Sections</option>
+            <option value="products">Products</option>
+            <option value="clients">Clients</option>
+            <option value="records">Records</option>
+          </select>
+          <input type="text" id="global-search-input" class="search-input" placeholder="Search Site" />
+          <button type="submit" class="search-btn" title="Search Site">&#128269;</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- BREADCRUMB & COMPANY HEADER -->
+    <div class="breadcrumb-area">
+      <div class="breadcrumb-line">
+        <span style="color:#0c6bb8; font-weight:bold;">&#8962;</span>
+        <span class="breadcrumb-orange">Company Portal &rsaquo;</span>
+        <span class="breadcrumb-title">Technocom Electronics Engineering Services</span>
+        <span>by Eduardo &ldquo;Ed&rdquo; C. Latina (Operations Manager)</span>
+      </div>
+      <div class="meta-subline">
+        DTI Business Name No.: <strong>5199849</strong> | Valid: 22 Aug 2023 &ndash; 22 Aug 2028 | Established: October 1997 (Bacolod City, Region VI)
+      </div>
+      <div class="return-link-line">
+        <a onclick="switchTab('clients')">&larr; View Full Client Roster &amp; Branches</a>
+      </div>
+    </div>
+
+    <!-- "WHAT'S THIS?" CONTEXT BANNER (APPEARS WHEN USER CLICKS ANY "WHAT'S THIS?" LINK) -->
+    <div id="whats-this-banner" class="whats-this-banner">
+      <span id="whats-this-text"></span>
+      <a onclick="document.getElementById('whats-this-banner').style.display='none'" style="font-weight:bold; margin-left:10px;">[Close]</a>
+    </div>
+
+    <!-- 5-COLUMN HORIZONTAL WORKFLOW / SERVICE PIPELINE RIBBON -->
+    <div class="workflow-ribbon">
+      <!-- Box 1: Consultation & Site Survey -->
+      <div class="wf-step tan">
+        <div>
+          <div class="wf-header">
+            <span class="wf-title">1. Consultation &amp; Site Survey</span>
+            <a class="whats-this" onclick="showWhatsThis('Stage 1 covers initial client inquiry intake, on-site technical survey, custom telecom/security system design, and itemized project costings.')">What&rsquo;s This?</a>
+          </div>
+          <ul class="wf-list">
+            <li><span class="ico ico-check">&#10003;</span><a onclick="scrollToInquiry()">Client Inquiry Intake</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('overview')">Site Assessment</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('telecom')">System Architecture Design</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('portal')">Costing &amp; Estimates</a></li>
+          </ul>
+        </div>
+        <div class="wf-footer">
+          <a onclick="switchTab('overview')">Project Workflow Guide</a>
+        </div>
+      </div>
+
+      <!-- Box 2: Core Systems Supply -->
+      <div class="wf-step tan">
+        <div>
+          <div class="wf-header">
+            <span class="wf-title">2. Core Systems Supply</span>
+            <a class="whats-this" onclick="showWhatsThis('Stage 2 covers direct hardware dealership and equipment provisioning across Panasonic, NEC, Hikvision, Dahua, Horing Lih, GFE, TOA, and Himmax lines.')">What&rsquo;s This?</a>
+          </div>
+          <ul class="wf-list">
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('telecom')">IP PABX / PBX Intercoms</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('cctv')">IP-CCTV Surveillance</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('alarm')">FDAS &amp; Burglar Alarms</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('audio')">TOA / Himmax Audio &amp; Queuing</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('telecom')">Structured Data Cabling</a></li>
+          </ul>
+        </div>
+        <div class="wf-footer">
+          <a onclick="switchTab('telecom')">View Full Product Line</a>
+        </div>
+      </div>
+
+      <!-- Box 3: Installation & Setup -->
+      <div class="wf-step tan">
+        <div>
+          <div class="wf-header">
+            <span class="wf-title">3. Installation &amp; Setup</span>
+            <a class="whats-this" onclick="showWhatsThis('Stage 3 covers field installation, structured voice/data cabling, and testing & commissioning executed by 4 regular technicians and 6-10 per-project technicians.')">What&rsquo;s This?</a>
+          </div>
+          <ul class="wf-list">
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('overview')">4 Regular Technicians</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('overview')">6&ndash;10 Per-Project Techs</a></li>
+          </ul>
+        </div>
+        <div class="wf-footer">
+          <a onclick="switchTab('clients')">View Installed Sites</a>
+        </div>
+      </div>
+
+      <!-- Box 4: Operations & Records -->
+      <div class="wf-step cream">
+        <div>
+          <div class="wf-header">
+            <span class="wf-title">4. Operations &amp; Records</span>
+            <a class="whats-this" onclick="showWhatsThis('Stage 4 tracks internal administrative records (contracts, estimates, costings, invoices) maintained on office PCs along with regular backups and pending account MFA review.')">What&rsquo;s This?</a>
+          </div>
+          <ul class="wf-list">
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('portal')">Client Contracts</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('portal')">Designs &amp; Estimates</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('portal')">Costings &amp; Invoices</a></li>
+            <li><span class="ico ico-check">&#10003;</span><a onclick="switchTab('portal')">Daily File Backups</a></li>
+            <li><span class="ico ico-stop">&minus;</span><a onclick="switchTab('portal')">Account MFA Upgrade</a></li>
+          </ul>
+        </div>
+        <div class="wf-footer">
+          <a onclick="switchTab('portal')">Open Records Portal</a>
+        </div>
+      </div>
+
+      <!-- Box 5: Support & Branches -->
+      <div class="wf-step cream">
+        <div>
+          <div class="wf-header">
+            <span class="wf-title">5. Support &amp; Branches</span>
+            <a class="whats-this" onclick="showWhatsThis('Stage 5 covers ongoing after-sales support and maintenance coordinated from the Brgy. Bata Main Shop/Office and San Juan St. Sales Office in Bacolod City.')">What&rsquo;s This?</a>
+          </div>
+          <ul class="wf-list">
+            <li><span class="ico ico-arrow">&rarr;</span><a onclick="scrollToContact()">Bata Shop &amp; Main Office</a></li>
+            <li><span class="ico ico-arrow">&rarr;</span><a onclick="scrollToContact()">San Juan St. Sales Office</a></li>
+            <li><span class="ico ico-arrow">&rarr;</span><a onclick="scrollToContact()">After-Sales Maintenance</a></li>
+          </ul>
+        </div>
+        <div class="wf-footer">
+          <a onclick="scrollToContact()">Contact Information</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- TWO-COLUMN MAIN BODY -->
+    <div class="lower-body-band">
+      <!-- LEFT SIDEBAR (210px) -->
+      <aside class="left-sidebar">
+        <a class="sidebar-support-link" onclick="scrollToContact()">
+          <span class="ico ico-arrow">&rarr;</span> Contact Operations Support
+        </a>
+
+        <!-- Icon Legend Box -->
+        <div class="sidebar-box">
+          <div class="sidebar-box-header">Icon Legend</div>
+          <div class="sidebar-box-body">
+            <ul class="legend-list">
+              <li><span class="ico ico-check">&#10003;</span> Active / Verified</li>
+              <li><span class="ico ico-stop">&minus;</span> Pending / Needs Review</li>
+              <li><span class="ico ico-warn">&#9888;</span> Action Required</li>
+              <li><span class="ico ico-clock">&#9201;</span> Scheduled / In Process</li>
+              <li><span class="ico ico-arrow">&rarr;</span> Reference Link</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Quick Office Info Box -->
+        <div class="sidebar-box" id="sidebar-contact-box">
+          <div class="sidebar-box-header">Quick Office Info</div>
+          <div class="sidebar-box-body office-info-block">
+            <p>
+              <strong>Shop / Main Office:</strong><br />
+              Blk. 8, Lot 15, Mt. Logan St., Montebello Subd., Circumferential Rd., Brgy. Bata, 6100 Bacolod City
+            </p>
+            <p>
+              <strong>Sales Office:</strong><br />
+              Unit 1 G/F Menchie Commercial Bldg., San Juan St., 6100 Bacolod City
+            </p>
+            <p>
+              <strong>Mobile Numbers:</strong><br />
+              +63 917 126 6287<br />
+              +63 933 879 0797<br />
+              +63 961 600 2284
+            </p>
+            <p>
+              <strong>Telefax:</strong><br />
+              +63 34 213 8533 Loc. 103
+            </p>
+            <p>
+              <strong>Viber / WhatsApp:</strong><br />
+              +63 917 126 6287
+            </p>
+            <p>
+              <strong>Email Addresses:</strong><br />
+              <a href="mailto:technocom.ed@gmail.com">technocom.ed@gmail.com</a><br />
+              <a href="mailto:edlatina999@gmail.com">edlatina999@gmail.com</a>
+            </p>
+            <p style="margin-bottom:0;">
+              <strong>Registered Owner:</strong><br />
+              Trisha Mae Vergara Latina<br />
+              <strong>Operations Manager:</strong><br />
+              Eduardo &ldquo;Ed&rdquo; C. Latina
+            </p>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT MAIN CONTENT AREA -->
+      <main class="main-content" id="main-content-area">
+
+        <!-- =============================================================== -->
+        <!-- SECTION A: COMPANY & OPERATIONS SUMMARY (DEFAULT VIEW)          -->
+        <!-- =============================================================== -->
+        <section id="view-overview" class="tab-view">
+          <h2 class="orange-heading">Company Summary</h2>
+
+          <div class="summary-split">
+            <!-- Left Classic Brochure Card -->
+            <div class="brochure-card">
+              <div class="brochure-card-top">
+                <div class="brochure-card-title">TECHNOCOM</div>
+                <div class="brochure-card-sub">Electronics Engineering Services</div>
+              </div>
+              <div class="brochure-card-bottom">
+                <div class="brochure-motto">&ldquo;Your Telecoms and Security Systems Provider&rdquo;</div>
+                <div>DTI Reg. No. <strong>5199849</strong></div>
+                <div>Est. October 1997</div>
+                <div style="margin-top:6px; border-top:1px solid #dddddd; padding-top:5px;">
+                  <a onclick="switchTab('telecom')">Product Catalog</a> &bull;
+                  <a onclick="switchTab('clients')">Client List</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Corporate Overview -->
+            <div class="summary-details">
+              <p>
+                <strong>TECHNOCOM Electronics Engineering Services</strong> (formerly <em>TECHNOCOM Systems</em>) was founded in October 1997 by <strong>Eduardo &ldquo;Ed&rdquo; C. Latina</strong> and is duly registered with the Department of Trade and Industry (DTI Business Name No. <strong>5199849</strong>, Region VI &ndash; Western Visayas, valid from 22 August 2023 to 22 August 2028; issued to Trisha Mae Vergara Latina). The company offers a wide range of advanced digital communications network solutions, engaging local engineering skills and technical know-how for the installation, integration, and maintenance of telecommunications and electronic security equipment.
+              </p>
+              <p>
+                With over two decades of industry leadership in Telecommunications and Security Systems Integration, Technocom serves government offices, hospitals, universities, banks, hotels, malls, industrial plants, builders, electrical contractors, and private residences across Bacolod City, Negros Occidental, Iloilo, Dumaguete, and Roxas City.
+              </p>
+
+              <table class="classic-table" style="margin-top:8px;">
+                <thead>
+                  <tr>
+                    <th style="width:28%;">Corporate Pillar</th>
+                    <th>Official Statement</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Company Vision</strong></td>
+                    <td>To be a renowned Telecommunications &amp; Security Systems provider with the capability to fully meet the demands in telecommunications and security systems technologies nationwide by developing highly competent professionals to provide knowledge-based systems engineering &amp; support, excellent sales and after-sales service; to adapt advances in technology; who are committed to professionalism and dedication to work, strong values towards quality and customer satisfaction.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Company Mission</strong></td>
+                    <td>To provide expedient business solutions through state-of-the-art electronics and telecommunications technology, cutting-edge information technology and value-added services available today and in the future; combined with the strategic strengths of our technology partners and dynamic management team committed to serving the needs of our clients in the most appropriate and cost-effective manner.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <section class="inquiry-panel" id="inquiry-panel" aria-labelledby="inquiry-heading">
+            <h3 class="sub-orange-heading" id="inquiry-heading" style="margin-top:0;">Request a Consultation</h3>
+            <p>Tell us how to reach you and which system you are interested in. We will use these details only to respond to your inquiry. Do not include passwords or other sensitive credentials.</p>
+            <form id="inquiry-form" onsubmit="submitInquiry(event)">
+              <div class="inquiry-grid">
+                <div class="inquiry-field">
+                  <label for="inquiry-name">Name</label>
+                  <input id="inquiry-name" name="name" type="text" autocomplete="name" maxlength="120" required />
+                </div>
+                <div class="inquiry-field">
+                  <label for="inquiry-email">Email</label>
+                  <input id="inquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required />
+                </div>
+                <div class="inquiry-field inquiry-field-full">
+                  <label for="inquiry-address">Address</label>
+                  <textarea id="inquiry-address" name="address" autocomplete="street-address" maxlength="500" required></textarea>
+                </div>
+                <div class="inquiry-field">
+                  <label for="inquiry-product">Product or system</label>
+                  <select id="inquiry-product" name="product" required>
+                    <option value="">Select a system</option>
+                    <option value="IP PABX / PBX and Nurse Call">IP PABX / PBX and Nurse Call</option>
+                    <option value="CCTV / Surveillance Security">CCTV / Surveillance Security</option>
+                    <option value="Fire and Burglar Alarm (FDAS)">Fire and Burglar Alarm (FDAS)</option>
+                    <option value="Public Address / Audio">Public Address / Audio</option>
+                    <option value="Data Networking / Structured Cabling">Data Networking / Structured Cabling</option>
+                    <option value="Biometrics / Queuing / Synchro-Clock">Biometrics / Queuing / Synchro-Clock</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <div class="inquiry-field inquiry-field-full">
+                  <label class="inquiry-consent" for="inquiry-consent">
+                    <input id="inquiry-consent" name="privacy_consent" type="checkbox" required />
+                    <span>I agree that Technocom may store these details to respond to this inquiry.</span>
+                  </label>
+                </div>
+              </div>
+              <button type="submit" class="classic-btn classic-btn-blue" style="margin-top:10px;">Send Inquiry</button>
+              <output id="inquiry-feedback" class="inquiry-feedback" aria-live="polite"></output>
+            </form>
+          </section>
+
+          <h3 class="sub-orange-heading">Workforce &amp; Internal IT Operations Overview</h3>
+          <table class="classic-table">
+            <thead>
+              <tr>
+                <th style="width:32%;">Operational Category</th>
+                <th>Current Configuration &amp; Practice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Field &amp; Technical Workforce</strong></td>
+                <td>4 Regular Technicians (full-time installation &amp; maintenance) + 6&ndash;10 Per-Project Technicians mobilized per deployment.</td>
+              </tr>
+              <tr>
+                <td><strong>IT &amp; PC Administration</strong></td>
+                <td>Managed directly by Operations Manager Eduardo C. Latina (internal PC troubleshooting, office workstations, and communications).</td>
+              </tr>
+              <tr>
+                <td><strong>Critical Business Records</strong></td>
+                <td>Client Contracts, System Designs &amp; Estimates, Project Costings, Billing Invoices, and Client Site Directories.</td>
+              </tr>
+              <tr>
+                <td><strong>Current Security &amp; Backup Posture</strong></td>
+                <td>Password protection enabled on PCs and business accounts (partial password reuse across some accounts); antivirus software installed; regular OS/mobile updates performed; regular file backups maintained with verified file recovery; immediate credential disable/reset protocol in place.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="sub-orange-heading">Complete Product Line &amp; Solutions Overview</h3>
+          <table class="classic-table" id="overview-products-table">
+            <thead>
+              <tr>
+                <th style="width:28%;">Solution Category</th>
+                <th>Equipment Models, Brands &amp; Capabilities</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>IP PABX / PBX Telephone-Intercom Systems</strong><br /><a onclick="switchTab('telecom')">View Telecom Details &raquo;</a></td>
+                <td>Panasonic PABX Telephone System (06 Trunklines x 16 Extensions expandable to 24x512; 04 Trunklines x 08 Extensions expandable to 8x24), NEC Intelligent Hybrid Type PABX (04x08 expandable to 24x128), NEC or Panasonic Digital Proprietary Telephone Console/Programmer with BLF &amp; Speakerphone, AT-40 or TS500mx Standard Analogue Single Line Telephone (SLT), Auto Attendant &amp; Voice Mail.</td>
+              </tr>
+              <tr>
+                <td><strong>CCTV / Surveillance Security Systems</strong><br /><a onclick="switchTab('cctv')">View CCTV Details &raquo;</a></td>
+                <td>IP-CCTV Surveillance Systems (04, 08, 16, 32, and 64-Channel NVR/DVR configurations), Bullet IR Cameras, Infrared Dome Cameras &amp; accessories, Mobile / PC Web Viewing, Video Door Phone with Electric Door Lock. Technology Partners: Dahua Technology, Hikvision, Hawkeye Security, Sanan.</td>
+              </tr>
+              <tr>
+                <td><strong>Hospital Calling / Nurse Call Intercoms</strong><br /><a onclick="switchTab('telecom')">View Telecom Details &raquo;</a></td>
+                <td>Nurse Call Monitoring Control System adapting Corridor Lamp, Emergency / Bathroom Pull Switch, Door / Corridor Indicator Light, and Bedside Intercom Pendant Buttons.</td>
+              </tr>
+              <tr>
+                <td><strong>Public Address / Audio Systems</strong><br /><a onclick="switchTab('audio')">View Audio Details &raquo;</a></td>
+                <td>Centralized / Zone Paging System &amp; Pipe-in Music / BGM System: TOA Integrated Amplifier (Bridgeable Type), TOA Remote Microphone (300 MX-150 Mono Maxsound), HPR-1400M / 1500L Professional Audio Equipment Rack, HA-310A Desk Paging Microphone, VS-300 Volume Selector, HBS-800 Ceiling Speaker, Ceiling/Box Type Speakers w/ Matching Transformer, Sakura / Crown AV-733US &amp; AV-300 Series Amplifier Mixer.</td>
+              </tr>
+              <tr>
+                <td><strong>Fire &amp; Burglar Alarm Systems (FDAS)</strong><br /><a onclick="switchTab('alarm')">View Alarm Details &raquo;</a></td>
+                <td>Addressable / Conventional Fire Alarm Control Panels: GFE Junior/Orion (12-Loop / 32-Zone up to 1,625 detectors) and Horing Lih (4-Loop / 16-Zone up to 1,500 detectors), GFE EU Photoelectric Smoke / Heat / Gas Detectors, HD-202W Manual Push/Pull Station, Valkyrie Sounder/Beacon, ES-202A Emergency Exit Sign, EL-21W Emergency Lighting, Burglar/Intruder Alarms &amp; RFID Door Access Electronic Console Keypad.</td>
+              </tr>
+              <tr>
+                <td><strong>Biometrics, Queuing &amp; Synchro-Clock</strong><br /><a onclick="switchTab('alarm')">View Systems &raquo;</a></td>
+                <td>Time &amp; Attendance (Biometrics) Machine, Touch Screen Queuing System (Wired Low-Cost Solution 4 with Queueing Host, Counter LED Displays, 485 Communication Protocol &amp; Common Ceiling Speaker for Hospitals/Banks), Himmax Synchro-Clock System (PC-based Master Software up to 200 clock drive circuit with bell/chime).</td>
+              </tr>
+              <tr>
+                <td><strong>Data Networking &amp; Structured Cabling</strong><br /><a onclick="switchTab('telecom')">View Network Details &raquo;</a></td>
+                <td>Data Networking (Switches / Routers), Wireless Data Network (Wi-Fi / Access Point / WAN), Structured Cabling System (Voice and Data), Network Design &amp; Management, Operations &amp; After-Sales Maintenance.</td>
+              </tr>
+            </tbody>
+          </table>
+
+          <h3 class="sub-orange-heading">Featured Valued Clients (Partial List as of December 2024)</h3>
+          <div class="table-toolbar">
+            <div>
+              <strong>Filter Client Directory:</strong>
+              <input type="text" id="inline-client-filter" onkeyup="renderClientsTable('inline-clients-tbody', this.value, document.getElementById('inline-city-select').value)" placeholder="Type client or system..." />
+              <select id="inline-city-select" onchange="renderClientsTable('inline-clients-tbody', document.getElementById('inline-client-filter').value, this.value)">
+                <option value="ALL">All Locations</option>
+                <option value="Bacolod">Bacolod City</option>
+                <option value="Talisay">Talisay City</option>
+                <option value="Silay">Silay City</option>
+                <option value="Iloilo">Iloilo City</option>
+                <option value="San Carlos">San Carlos City</option>
+                <option value="Other">Other Cities</option>
+              </select>
+            </div>
+            <a onclick="switchTab('clients')">Open Full Directory View &raquo;</a>
+          </div>
+          <table class="classic-table">
+            <thead>
+              <tr>
+                <th style="width:36%;">Client / Customer</th>
+                <th style="width:30%;">Address / Location</th>
+                <th style="width:34%;">Systems / Products Installed</th>
+              </tr>
+            </thead>
+            <tbody id="inline-clients-tbody"></tbody>
+          </table>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION B: PABX, TELECOM & STRUCTURED CABLING TAB               -->
+        <!-- =============================================================== -->
+        <section id="view-telecom" class="tab-view" style="display:none;">
+          <h2 class="orange-heading">IP PABX / PBX Telephone-Intercom, Nurse Call &amp; Data Networking</h2>
+          <p>Technocom supplies, installs, and programs enterprise voice communication systems, hospital nurse-call networks, and structured voice/data cabling infrastructure across Western Visayas.</p>
+
+          <table class="classic-table">
+            <thead>
+              <tr>
+                <th style="width:30%;">Product / System</th>
+                <th style="width:22%;">Brand / Series</th>
+                <th>Technical Specifications &amp; Capacity</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Panasonic PABX Telephone System (Large)</strong></td>
+                <td>Panasonic</td>
+                <td>06 Trunklines x 16 Extensions/Locals with built-in Auto Attendant System; expandable up to 24 Trunklines x 512 Extensions.</td>
+              </tr>
+              <tr>
+                <td><strong>NEC Intelligent Hybrid Type PABX</strong></td>
+                <td>NEC Technologies</td>
+                <td>04 Trunklines x 08 Extensions/Locals with built-in Auto Attendant System; expandable up to 24 Trunklines x 128 LC / 128 Extensions.</td>
+              </tr>
+              <tr>
+                <td><strong>Panasonic PABX Telephone System (Compact)</strong></td>
+                <td>Panasonic</td>
+                <td>04 Trunklines x 08 Extensions/Locals with built-in Auto Attendant System; expandable up to 8 Trunklines x 24 Extensions.</td>
+              </tr>
+              <tr>
+                <td><strong>Digital Proprietary Telephone Console</strong></td>
+                <td>NEC / Panasonic</td>
+                <td>Programmer / ITS Telephone Set with Speakerphone, Function Key Buttons with BLF (Busy Lamp Field), and call transfer controls.</td>
+              </tr>
+              <tr>
+                <td><strong>Standard Analogue Telephone (SLT)</strong></td>
+                <td>AT-40 / TS500mx</td>
+                <td>Analogue Single Line Telephone unit with hold, flash, and redial buttons for extensions and guest rooms.</td>
+              </tr>
+              <tr>
+                <td><strong>Hospital / Nurse Call Intercom System</strong></td>
+                <td>Healthcare Intercom</td>
+                <td>Nurse Call Monitoring Control System adapting Corridor Lamp, Emergency / Bathroom Switch, Door / Corridor Light, and Bedside Intercom Pendant Buttons.</td>
+              </tr>
+              <tr>
+                <td><strong>Data Networking &amp; Structured Cabling</strong></td>
+                <td>Enterprise LAN/WAN</td>
+                <td>Data Switches &amp; Routers, Wireless Data Network (Wi-Fi / Access Points / WAN), Structured Voice &amp; Data Cabling, Network Design &amp; Management, and Operations &amp; Maintenance.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION C: IP-CCTV & VIDEO SURVEILLANCE TAB                     -->
+        <!-- =============================================================== -->
+        <section id="view-cctv" class="tab-view" style="display:none;">
+          <h2 class="orange-heading">IP-CCTV &amp; Video Surveillance Security Systems</h2>
+          <p>Authorized solution provider for <strong>Dahua Technology</strong>, <strong>Hikvision</strong>, <strong>Hawkeye Security</strong>, and <strong>Sanan</strong> surveillance hardware—offering 04-channel up to 64-channel deployments with remote mobile and PC web viewing.</p>
+
+          <table class="classic-table">
+            <thead>
+              <tr>
+                <th style="width:30%;">Surveillance Component</th>
+                <th style="width:22%;">Supported Brands</th>
+                <th>System Capabilities &amp; Deployment Scope</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>IP-CCTV NVR / DVR Packages</strong></td>
+                <td>Hikvision, Dahua, Hawkeye, Sanan</td>
+                <td>Scalable 04-Channel, 08-Channel, 16-Channel, 32-Channel, and 64-Channel IP-CCTV recording systems with HDD storage and power supply units.</td>
+              </tr>
+              <tr>
+                <td><strong>Bullet IR Cameras</strong></td>
+                <td>Hikvision / Dahua</td>
+                <td>Weather-resistant outdoor/perimeter infrared night-vision bullet cameras for factories, warehouses, parking lots, and campuses.</td>
+              </tr>
+              <tr>
+                <td><strong>Infrared Dome Cameras &amp; PTZ</strong></td>
+                <td>Hikvision / Dahua</td>
+                <td>Indoor/ceiling dome cameras, motorized PTZ domes, baluns, power adapters, and network accessories for offices, banks, and retail stores.</td>
+              </tr>
+              <tr>
+                <td><strong>Remote Viewing &amp; Intercom</strong></td>
+                <td>PC Web / Mobile App</td>
+                <td>IP-type Mobile and PC Web Viewing configuration, plus Video Door Phone units integrated with Electric Door Locks.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION D: FIRE, BURGLAR ALARM, BIOMETRICS & QUEUING TAB        -->
+        <!-- =============================================================== -->
+        <section id="view-alarm" class="tab-view" style="display:none;">
+          <h2 class="orange-heading">Fire Detection (FDAS), Burglar Alarms, Biometrics &amp; Queuing Systems</h2>
+          <p>Code-compliant fire detection and alarm systems (FDAS), intruder alarms, RFID door access, synchro-clock systems, and multi-counter hospital/bank queuing terminals.</p>
+
+          <table class="classic-table">
+            <thead>
+              <tr>
+                <th style="width:32%;">System / Device Model</th>
+                <th style="width:20%;">Category</th>
+                <th>Specifications &amp; Features</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>GFE Junior / Orion Fire Alarm System</strong></td>
+                <td>Addressable FDAS</td>
+                <td>12-Loop / 32-Zone Conventional or Addressable Fire Alarm Control Panel supporting up to 1,625 detectors and accessories.</td>
+              </tr>
+              <tr>
+                <td><strong>Horing Lih Fire Alarm System</strong></td>
+                <td>Conventional / Addr. FDAS</td>
+                <td>4-Loop / 16-Zone Conventional or Addressable Fire Alarm Control Panel supporting up to 1,500 detectors and accessories.</td>
+              </tr>
+              <tr>
+                <td><strong>GFE EU Detectors &amp; Notification Devices</strong></td>
+                <td>FDAS Field Devices</td>
+                <td>Photoelectric Smoke, Heat, and Gas Detectors; HD-202W Manual Push/Pull Station; Valkyrie Sounder/Beacon; ES-202A Emergency Exit Sign; EL-21W Emergency Lighting.</td>
+              </tr>
+              <tr>
+                <td><strong>RFID Door Access &amp; Burglar Alarm</strong></td>
+                <td>Intruder &amp; Access</td>
+                <td>Electronic Console Keypad for burglar alarm arming/disarming and RFID proximity door access control.</td>
+              </tr>
+              <tr>
+                <td><strong>Himmax Synchro-Clock System</strong></td>
+                <td>Time Synchronization</td>
+                <td>PC-based Synchro-Clock Time Master Software driving up to a 200-clock circuit with automated bell or chime scheduling.</td>
+              </tr>
+              <tr>
+                <td><strong>Touch Screen Queuing &amp; Biometrics</strong></td>
+                <td>Queue &amp; Attendance</td>
+                <td>Wired Low-Cost Solution 4 Touch Screen Queueing Host with Counter LED Displays, RS-485 protocol, audio ceiling speaker (for Hospitals/Banks), plus Biometric Time &amp; Attendance terminals.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION E: AUDIO & ZONE PAGING TAB                              -->
+        <!-- =============================================================== -->
+        <section id="view-audio" class="tab-view" style="display:none;">
+          <h2 class="orange-heading">Public Address (PA), Zone Paging &amp; Professional Audio Systems</h2>
+          <p>Commercial and industrial sound reinforcement, centralized/zone paging, and background music (BGM) systems powered by <strong>TOA</strong> and <strong>Sakura / Crown</strong> audio hardware.</p>
+
+          <table class="classic-table">
+            <thead>
+              <tr>
+                <th style="width:32%;">Audio Equipment</th>
+                <th style="width:20%;">Brand / Model</th>
+                <th>Application &amp; Specifications</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>TOA Integrated Amplifier</strong></td>
+                <td>TOA</td>
+                <td>Bridgeable-type integrated amplifier engineered for pipe-in background music (BGM) and multi-zone PA paging systems.</td>
+              </tr>
+              <tr>
+                <td><strong>TOA Remote Paging Microphone</strong></td>
+                <td>300 MX-150 Mono</td>
+                <td>Maxsound remote microphone for medium and large commercial/industrial public address paging installations.</td>
+              </tr>
+              <tr>
+                <td><strong>Professional Audio Equipment Rack</strong></td>
+                <td>HPR-1400M / 1500L</td>
+                <td>Rack-mounted audio distribution console designed for Hotels, Malls, Schools, Hospitals, and Factories.</td>
+              </tr>
+              <tr>
+                <td><strong>Paging Microphones, Speakers &amp; Selectors</strong></td>
+                <td>HA-310A / VS-300 / HBS-800</td>
+                <td>HA-310A Desk Paging Microphone, VS-300 Wall Volume Selector, HBS-800 Ceiling Speaker, and Box-Type Speakers with matching line transformers.</td>
+              </tr>
+              <tr>
+                <td><strong>Amplifier Mixer</strong></td>
+                <td>Sakura / Crown AV-733US</td>
+                <td>AV-733US and AV-300 Series multi-channel amplifier mixers for zone audio control.</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION F: FULL VALUED CLIENTS DIRECTORY TAB                    -->
+        <!-- =============================================================== -->
+        <section id="view-clients" class="tab-view" style="display:none;">
+          <h2 class="orange-heading">Valued Clients Directory (Partial List as of December 2024)</h2>
+          <p>Complete searchable roster of institutional, commercial, industrial, healthcare, and government clients served by Technocom Electronics Engineering Services and Technocom Systems.</p>
+
+          <div class="table-toolbar">
+            <div>
+              <strong>Search Clients:</strong>
+              <input type="text" id="full-client-filter" onkeyup="renderClientsTable('full-clients-tbody', this.value, document.getElementById('full-city-select').value)" placeholder="Filter by client, city, or system..." style="width:210px;" />
+              <select id="full-city-select" onchange="renderClientsTable('full-clients-tbody', document.getElementById('full-client-filter').value, this.value)">
+                <option value="ALL">All Locations (65+ Clients)</option>
+                <option value="Bacolod">Bacolod City</option>
+                <option value="Talisay">Talisay City</option>
+                <option value="Silay">Silay City</option>
+                <option value="Iloilo">Iloilo City</option>
+                <option value="San Carlos">San Carlos City</option>
+                <option value="Other">Other Cities (Bago, Kabankalan, Dumaguete, Roxas, Laguna)</option>
+              </select>
+            </div>
+            <span id="full-client-count" style="font-weight:bold; color:#003366;"></span>
+          </div>
+
+          <table class="classic-table">
+            <thead>
+              <tr>
+                <th style="width:36%;">Client / Customer Name</th>
+                <th style="width:30%;">Address / City</th>
+                <th style="width:34%;">Installed Systems / Products</th>
+              </tr>
+            </thead>
+            <tbody id="full-clients-tbody"></tbody>
+          </table>
+        </section>
+
+        <!-- =============================================================== -->
+        <!-- SECTION G: OPERATIONS & RECORDS PORTAL (HTTP TEST ENVIRONMENT)  -->
+        <!-- =============================================================== -->
+        <section id="view-portal" class="tab-view" style="display:none;">
+          <h2 class="orange-heading">Operations &amp; Records Portal (Internal Staff Access)</h2>
+          
+          <!-- ADMINISTRATOR LOGIN FORM (SHOWN WHEN SIGNED OUT) -->
+          <div id="portal-login-panel" class="login-panel-box">
+            <h4>Administrator Sign In</h4>
+            
+            <form method="post" action="#portal-login" onsubmit="handlePortalLogin(event)">
+              <div class="form-row">
+                <label for="portal-user">Admin username:</label>
+                <input type="text" id="portal-user" name="username" autocomplete="username" placeholder="Website admin username" required />
+              </div>
+              <div class="form-row">
+                <label for="portal-pass">Admin password:</label>
+                <input type="password" id="portal-pass" name="password" autocomplete="current-password" placeholder="Website admin password" required />
+              </div>
+              <div class="form-row" style="margin-bottom:4px;">
+                <label></label>
+                <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+                  <button type="submit" class="classic-btn classic-btn-blue">Sign In</button>
+                </div>
+              </div>
+              <div id="login-feedback" style="font-size:11px; color:#cc2222; margin-top:6px;"></div>
+            </form>
+          </div>
+
+          <!-- AUTHENTICATED INTERNAL RECORDS VIEW (SHOWN WHEN LOGGED IN) -->
+          <div id="portal-records-panel" style="display:none;">
+            <div style="background-color:#eef6ee; border:1px solid #99cc99; padding:7px 10px; margin-bottom:12px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+              <span>
+                <span class="ico ico-check">&#10003;</span>
+                Authenticated as <strong id="logged-in-display"></strong> &mdash; Administrator Session Active
+              </span>
+              <span style="display:flex; gap:8px; flex-wrap:wrap;">
+                <a class="classic-btn classic-btn-blue" href="admin.php">Consultation Admin Dashboard</a>
+                <button type="button" class="classic-btn" onclick="handlePortalLogout()">Log Out</button>
+              </span>
+            </div>
+
+            <!-- Record Filter & Search Form (Useful for HTTP Form/Input Testing) -->
+            <div class="table-toolbar">
+              <form onsubmit="filterInternalRecords(event)" style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
+                <label for="record-type-filter"><strong>Record Category:</strong></label>
+                <select id="record-type-filter" onchange="filterInternalRecords(event)">
+                  <option value="ALL">All Internal Records</option>
+                  <option value="Client Contract">Client Contracts</option>
+                  <option value="Design & Estimate">Designs &amp; Estimates</option>
+                  <option value="Project Costing">Costings</option>
+                  <option value="Invoice">Invoices</option>
+                </select>
+                <input type="text" id="record-query-input" placeholder="Search Ref ID or Client..." />
+                <button type="submit" class="classic-btn">Filter Records</button>
+              </form>
+              <span style="font-size:10.5px; color:#555555;">Backup Status: <strong>Verified (Daily Local + Off-site Copy)</strong></span>
+            </div>
+
+            <table class="classic-table">
+              <thead>
+                <tr>
+                  <th style="width:15%;">Ref ID</th>
+                  <th style="width:18%;">Record Type</th>
+                  <th style="width:27%;">Client / Project Site</th>
+                  <th style="width:24%;">Scope / File Reference</th>
+                  <th style="width:16%;">Amount / Status</th>
+                </tr>
+              </thead>
+              <tbody id="internal-records-tbody"></tbody>
+            </table>
+
+            <!-- File Backup & Security Checklist Table -->
+            <h3 class="sub-orange-heading">Workstation Backup &amp; Account Security Log</h3>
+            <table class="classic-table">
+              <thead>
+                <tr>
+                  <th style="width:28%;">Control / Item</th>
+                  <th style="width:16%;">Status</th>
+                  <th>Operational Notes</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Client Contracts &amp; Invoices Backup</strong></td>
+                  <td><span class="ico ico-check">&#10003;</span> Completed</td>
+                  <td>Regularly backed up with verified file recovery readiness in case of workstation failure.</td>
+                </tr>
+                <tr>
+                  <td><strong>OS &amp; Mobile Security Updates</strong></td>
+                  <td><span class="ico ico-check">&#10003;</span> Up to Date</td>
+                  <td>Workstation operating systems and technician mobile devices updated regularly.</td>
+                </tr>
+                <tr>
+                  <td><strong>Endpoint Antivirus Protection</strong></td>
+                  <td><span class="ico ico-check">&#10003;</span> Active</td>
+                  <td>Antivirus software installed and running on office PCs.</td>
+                </tr>
+                <tr>
+                  <td><strong>Email &amp; Portal Account MFA</strong></td>
+                  <td><span class="ico ico-stop">&minus;</span> Pending</td>
+                  <td>Recommended upgrade to eliminate partial password reuse and mitigate phishing link exposure.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </main>
+    </div>
+
+    <!-- CLASSIC FOOTER -->
+    <footer class="site-footer">
+      <div>
+        &copy; 1997&ndash;2026 <strong>Technocom Electronics Engineering Services</strong> &bull; Brgy. Bata &amp; San Juan St., Bacolod City, Negros Occidental
+      </div>
+      <div>
+        Technocom Electronics Engineering Services &mdash; Internal Portal &amp; Corporate Profile (Local Lab Environment)
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // =========================================================================
+    // FULL VALUED CLIENTS DATA (DEC 2024 PROFILE - ALL LISTED CLIENTS)
+    // =========================================================================
+    const VALUED_CLIENTS = [
+      { name: "Ayala Land Corp.", location: "North Point, Talisay City", city: "Talisay", system: "Telecommunications PABX" },
+      { name: "All Asian Counter Trade", location: "Tangub, Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Asian Institute of Medical Simulation", location: "Lacson St., Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Aboy's Restaurant", location: "Liroville Subd., Bacolod City", city: "Bacolod", system: "Telecoms & Security Systems" },
+      { name: "Bongbong's Piaya Factory", location: "Brgy. Alijis, Bacolod City", city: "Bacolod", system: "32-Channel CCTV & Telecoms Security Systems" },
+      { name: "Bongbong's Piaya Store (Robinsons Bacolod)", location: "Robinsons Mall, Bacolod City", city: "Bacolod", system: "04-Channel CCTV System" },
+      { name: "Bongbong's Piaya Store (Robinsons Iloilo)", location: "Robinsons Mall, Iloilo City", city: "Iloilo", system: "04-Channel CCTV System" },
+      { name: "Bongbong's Piaya Store (Robinsons Dumaguete)", location: "Robinsons Mall, Dumaguete City", city: "Other", system: "08-Channel CCTV System" },
+      { name: "CENECO (Electric Coop)", location: "Mabini St., Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Citi Appliance Corp.", location: "Mabini Street, Bacolod City", city: "Bacolod", system: "Telecommunications & Security" },
+      { name: "Check Inn Pension Corp.", location: "Luzuriaga St., Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "EMCOR, Inc.", location: "Araneta St., Bacolod City", city: "Bacolod", system: "Telecommunications & Security" },
+      { name: "Pilipinas Shell Corp.", location: "Lapuz Depot, Bacolod & Iloilo City", city: "Iloilo", system: "Telecoms PABX / FDAS" },
+      { name: "Shell Station (EMB)", location: "Lacson, Mandalagan, Bacolod City", city: "Bacolod", system: "08-Channel CCTV System" },
+      { name: "Shell Station (Cooper)", location: "Villamonte, Bacolod City", city: "Bacolod", system: "04-Channel CCTV System" },
+      { name: "Pacific Consultants, Inc.", location: "Silay Airport, B. C.", city: "Silay", system: "Telecommunications PABX" },
+      { name: "Takenaka Corporation", location: "New Bacolod (Silay) Airport", city: "Silay", system: "Telecommunications & Security" },
+      { name: "Silay (Bacolod) Airport", location: "McKinley Road, Silay City", city: "Silay", system: "16-Channel CCTV Provision" },
+      { name: "BMW Autobahn Showroom", location: "Hi-way, Talisay City", city: "Talisay", system: "Telecommunications PABX" },
+      { name: "Toyota Motors Corp.", location: "Brgy. Tangub, Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Honda Cars - Negros", location: "Highway, Talisay City", city: "Talisay", system: "Telecommunications PABX" },
+      { name: "Ford Motors", location: "Bacolod City, Iloilo City", city: "Iloilo", system: "Telecommunications PABX" },
+      { name: "San Carlos Bioenergy, Inc.", location: "Biofuel Milling Plant, San Carlos City", city: "San Carlos", system: "Security Systems CCTV" },
+      { name: "Colegio de San Agustin", location: "B.S. Aquino Drive, Bacolod City", city: "Bacolod", system: "Telecommunications & Security" },
+      { name: "TUP-Visayas", location: "Capitan Sabi, Talisay City, Negros Occidental", city: "Talisay", system: "Telecommunications PABX" },
+      { name: "Trinity Christian School", location: "Villa Angela Subd., B. C.", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "University of St. La Salle (USLS)", location: "La Salle Ave., Bacolod City", city: "Bacolod", system: "48-Channel CCTV System & Telecommunications PABX" },
+      { name: "West Negros University", location: "Burgos Street, Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Vallacar Transit, Inc. (CERES Liner)", location: "Mansilingan, Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Rural Bank of Hinigaran", location: "Burgos St., Bacolod City", city: "Bacolod", system: "Telecoms PABX / FDAS" },
+      { name: "Development Bank of the Philippines", location: "Center Mall, San Carlos City", city: "San Carlos", system: "Telecoms & Security / FDAS" },
+      { name: "Silver Dragon Const. Corp.", location: "Brgy. Mansilingan, Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Roxas City Memorial Hospital", location: "Roxas Avenue, Roxas City", city: "Other", system: "Telecommunications PABX" },
+      { name: "Bacolod Our Lady of Mercy Hospital", location: "Brgy. Eroreco, Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Pearl Manor Hotel", location: "B.S. Aquino Drive, Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "TRANSCO (NAPOCOR)", location: "Mansilingan Power Plant, B. C.", city: "Bacolod", system: "Security Systems" },
+      { name: "Bacolod Legacy Pension", location: "Liroville Subd., Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Jade Court Inn", location: "Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Taculing Court Apartelle", location: "Magsaysay Ave., Bacolod City", city: "Bacolod", system: "Telecommunications PABX" },
+      { name: "Tamera Plaza Inn", location: "Lacson Street, Bacolod City", city: "Bacolod", system: "Telecommunications Hotel SW" },
+      { name: "Nature's Village Hotel & Rest.", location: "Talisay City", city: "Talisay", system: "Telecommunications PABX" },
+      { name: "Hawaiian Phil. Company", location: "Mill Site, Silay City", city: "Silay", system: "Security Systems CCTV / FDAS" },
+      { name: "Robinsons Dept. Store", location: "Lacson St., Bacolod City", city: "Bacolod", system: "Telecommunications & Security" },
+      { name: "Gaisano Dept. Store / City Mall", location: "Gatuslao St., Bacolod City", city: "Bacolod", system: "Telecommunications & 04-Channel CCTV" },
+      { name: "Talisay City Hall", location: "Talisay City, Negros Occidental", city: "Talisay", system: "PABX Telephone System" },
+      { name: "Riverside College & RMCI ICU Complex", location: "B.S. Aquino Dr., Bacolod City", city: "Bacolod", system: "16-Channel CCTV, Telecoms & Security / FDAS" },
+      { name: "Riverside Medical Center", location: "B.S. Aquino Drive, Bacolod City", city: "Bacolod", system: "16-Channel CCTV, Telecoms & Security / FDAS" },
+      { name: "Medical Arts Building", location: "Riverside Compound, Bacolod City", city: "Bacolod", system: "Telecommunications and Security Systems / FDAS" },
+      { name: "Foodman Industries, Inc.", location: "Homesite Subd., Bacolod City", city: "Bacolod", system: "08-Channel CCTV & Telecommunications Security" },
+      { name: "Merci Bread & Pastries Plant", location: "Hervias Subd., Bacolod City", city: "Bacolod", system: "Telecommunications" },
+      { name: "Lopue's Department Stores", location: "Araneta St., San Sebastian, Mandalagan, Kabankalan & Sagay", city: "Bacolod", system: "Telecoms & Security Systems / FDAS" },
+      { name: "Ovy Mansion", location: "Bacolod City, Negros Occidental", city: "Bacolod", system: "64-Channel IP-CCTV, IP-PABX, Wi-Fi & Video Doorphone" },
+      { name: "Richmond Hotel & Rest.", location: "McKinley Rd., Silay City", city: "Silay", system: "16-Channel CCTV & Telecoms Security / FDAS" },
+      { name: "Spirits Boutique", location: "San Juan Street, Bacolod City", city: "Bacolod", system: "08-Channel CCTV Security Systems" },
+      { name: "Adidas / Converse / Nike / Puma / Levis", location: "Robinsons Land Corp., Bacolod City", city: "Bacolod", system: "CCTV Systems, POS, LAN" },
+      { name: "Big Ben Jeans & Sportswear", location: "San Juan Street, Bacolod City", city: "Bacolod", system: "CCTV Systems, LAN" },
+      { name: "Malachi Lending Company", location: "Sto. Nino, Bacolod City", city: "Bacolod", system: "Telecoms & Security Systems / FDAS" },
+      { name: "Breadmaster Supermart", location: "Sto. Nino, Bacolod City", city: "Bacolod", system: "Telecoms & Security Systems / FDAS" },
+      { name: "Domingo Lacson Nat'l. HS", location: "Sta. Clara Subd., Bacolod City", city: "Bacolod", system: "PABX Telephone System" },
+      { name: "VYD Holdings Corp / VVC Foods Corp.", location: "6th-Lacson & V. Galo St., Bacolod City", city: "Bacolod", system: "Telecommunications" },
+      { name: "Bacolod Ventures / Mindanao Lumber / Firm Builders", location: "Capitolville, Lopez Jaena & 21st Lacson, Bacolod", city: "Bacolod", system: "Telecommunications" },
+      { name: "Informatics Computer Center", location: "Burgos Street, Bacolod City", city: "Bacolod", system: "Telecommunications" },
+      { name: "Kabankalan City Public Market", location: "Kabankalan City", city: "Other", system: "Communications & Security / FDAS" },
+      { name: "HPCO Agridev. Corp.", location: "Figueroa Street, Silay City", city: "Silay", system: "Telecommunications & Security / FDAS" },
+      { name: "Bago City Hospital", location: "Poblacion, Bago City", city: "Other", system: "Telecommunications" },
+      { name: "Ting-Ting's Restaurant", location: "B.S. Aquino Drive, Bacolod City", city: "Bacolod", system: "CCTV Security Systems" },
+      { name: "Buenos Aires Resort", location: "Bago City", city: "Other", system: "Telecommunications" },
+      { name: "Centroplex Mall", location: "Rizal St., Bacolod City", city: "Bacolod", system: "Telecommunications & Security / FDAS" },
+      { name: "Carmelite Missionaries / Bacolod Executive Inn", location: "Brgy. 9 & San Sebastian St., Bacolod City", city: "Bacolod", system: "Telecommunications & Security" },
+      { name: "Millhill Missionaries", location: "Iloilo City", city: "Iloilo", system: "Telecommunications" },
+      { name: "Island Merchants Corp. / Prime Distribution, Inc.", location: "HVG Warehouse, Bacolod City", city: "Bacolod", system: "Telecommunications" },
+      { name: "AR Engineering Services", location: "Brgy. Villamonte, Bacolod City", city: "Bacolod", system: "Telecommunications & Security / FDAS" },
+      { name: "University of Perpetual Help & UPHLB Medical Ctr.", location: "Sto. Nino, Binan, Laguna", city: "Other", system: "Telecommunications System / FDAS" },
+      { name: "AX Currency Exchange", location: "6th Street, Bacolod City", city: "Bacolod", system: "Telecoms, CCTV & Wi-Fi Systems" },
+      { name: "7-Eleven Convenience Store", location: "Bacolod City, Negros Occidental", city: "Bacolod", system: "CCTV Systems" },
+      { name: "Bacolod Jail Management & Penology (BJMP)", location: "Magsaysay Ave., Bacolod City", city: "Bacolod", system: "CCTV Security System" },
+      { name: "L'Ecole Prep School", location: "La Salle Avenue, Bacolod City", city: "Bacolod", system: "16-Channel CCTV System" },
+      { name: "Hardy Marketing Ent.", location: "Lacson Street, Bacolod City", city: "Bacolod", system: "CCTV Security Systems" },
+      { name: "SB Rice Mill Plant", location: "Leganes Town, Iloilo City", city: "Iloilo", system: "16-Channel CCTV System" },
+      { name: "JV Landmark Consultants / Project Smack Down / Flourish Water", location: "Arevalo, Jaro & Mandurriao, Iloilo City", city: "Iloilo", system: "16-Channel CCTV & Security Systems" },
+      { name: "Mushu Asian Restaurant", location: "20th - Lacson Sts., Bacolod City", city: "Bacolod", system: "04-Channel CCTV System" },
+      { name: "Petron Gas Station / TOTAL Gasoline Station", location: "Talisay City & Binalbagan, Neg. Occ.", city: "Talisay", system: "08-Channel CCTV Systems" },
+      { name: "Greenrak Enterprises / U-Rock Jewelry / Diamante Jewelry", location: "VSB Bldg., Circumferential Rd. & Robinsons Bacolod", city: "Bacolod", system: "08-Ch & 04-Ch CCTV Systems" },
+      { name: "South Bacolod General Hospital & Med. Ctr., Inc.", location: "Bacolod City", city: "Bacolod", system: "Fire Detection Alarm System (FDAS) & PABX Telephone" },
+      { name: "Hari Works Corporation", location: "Bacolod City, Negros Occidental", city: "Bacolod", system: "CCTV System" },
+      { name: "Visayan Maritime Academy", location: "Sum-ag, Bacolod City", city: "Bacolod", system: "PABX Telephone System" },
+      { name: "A & M Medicare Products", location: "6th, Bacolod City", city: "Bacolod", system: "CCTV / Fire Alarm Systems" },
+      { name: "Carlos Hilado State College", location: "B.S. Aquino Drive, Bacolod City", city: "Bacolod", system: "CCTV Security Systems" }
+    ];
+
+    // =========================================================================
+    // NAVIGATION & TAB SWITCHING
+    // =========================================================================
+    function switchTab(tabKey) {
+      document.querySelectorAll('.top-tab').forEach(tab => {
+        if (tab.dataset.tab === tabKey) {
+          tab.classList.add('active');
+        } else {
+          tab.classList.remove('active');
+        }
+      });
+
+      document.querySelectorAll('.tab-view').forEach(section => {
+        section.style.display = 'none';
+      });
+
+      const targetSection = document.getElementById('view-' + tabKey);
+      if (targetSection) {
+        targetSection.style.display = 'block';
+      }
+    }
+
+    function showWhatsThis(message) {
+      const banner = document.getElementById('whats-this-banner');
+      const textEl = document.getElementById('whats-this-text');
+      textEl.innerHTML = '<strong>Workflow Info:</strong> ' + message;
+      banner.style.display = 'flex';
+    }
+
+    function scrollToContact() {
+      const box = document.getElementById('sidebar-contact-box');
+      if (box) {
+        box.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        box.style.outline = '2px solid #d96b14';
+        setTimeout(() => { box.style.outline = 'none'; }, 1800);
+      }
+    }
+
+    function scrollToInquiry() {
+      switchTab('overview');
+      const panel = document.getElementById('inquiry-panel');
+      if (panel) {
+        panel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        document.getElementById('inquiry-name').focus({ preventScroll: true });
+      }
+    }
+
+    async function submitInquiry(event) {
+      event.preventDefault();
+      const form = document.getElementById('inquiry-form');
+      const feedback = document.getElementById('inquiry-feedback');
+      const submitButton = form.querySelector('button[type="submit"]');
+      const data = {
+        name: form.elements.name.value.trim(),
+        email: form.elements.email.value.trim(),
+        address: form.elements.address.value.trim(),
+        product: form.elements.product.value,
+        privacy_consent: form.elements.privacy_consent.checked
+      };
+
+      feedback.textContent = 'Sending your inquiry...';
+      feedback.style.color = '#333333';
+      submitButton.disabled = true;
+
+      try {
+        const response = await fetch('api/submit-inquiry.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        });
+        const result = await response.json();
+        if (!response.ok) {
+          throw new Error(result.error || 'Unable to send your inquiry. Please try again.');
+        }
+
+        form.reset();
+        feedback.textContent = result.message;
+        feedback.style.color = '#2e8b22';
+      } catch (error) {
+        feedback.textContent = error.message || 'Unable to send your inquiry. Please try again.';
+        feedback.style.color = '#cc2222';
+      } finally {
+        submitButton.disabled = false;
+      }
+    }
+
+    // =========================================================================
+    // CLIENT DIRECTORY RENDERING & FILTERING
+    // =========================================================================
+    function renderClientsTable(tbodyId, queryText = '', cityFilter = 'ALL') {
+      const tbody = document.getElementById(tbodyId);
+      if (!tbody) return;
+      const q = (queryText || '').toLowerCase().trim();
+
+      const filtered = VALUED_CLIENTS.filter(item => {
+        const cityMatch = cityFilter === 'ALL' || item.city === cityFilter;
+        const textMatch = !q ||
+          item.name.toLowerCase().includes(q) ||
+          item.location.toLowerCase().includes(q) ||
+          item.system.toLowerCase().includes(q);
+        return cityMatch && textMatch;
+      });
+
+      const countEl = document.getElementById('full-client-count');
+      if (countEl && tbodyId === 'full-clients-tbody') {
+        countEl.textContent = 'Showing ' + filtered.length + ' of ' + VALUED_CLIENTS.length + ' clients';
+      }
+
+      if (filtered.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="3" style="text-align:center; color:#666666; padding:12px;">No matching client entries found.</td></tr>';
+        return;
+      }
+
+      // On overview inline table, show top 15 unless searching
+      const rows = (tbodyId === 'inline-clients-tbody' && !q && cityFilter === 'ALL')
+        ? filtered.slice(0, 15)
+        : filtered;
+
+      tbody.innerHTML = rows.map(c => `
+        <tr>
+          <td><strong>${c.name}</strong></td>
+          <td>${c.location}</td>
+          <td>${c.system}</td>
+        </tr>
+      `).join('');
+    }
+
+    // =========================================================================
+    // TOP BLUE BAR SITE SEARCH
+    // =========================================================================
+    function executeSiteSearch(e) {
+      e.preventDefault();
+      const scope = document.getElementById('global-search-scope').value;
+      const query = document.getElementById('global-search-input').value.trim();
+      if (!query) return;
+
+      if (scope === 'clients') {
+        switchTab('clients');
+        document.getElementById('full-client-filter').value = query;
+        renderClientsTable('full-clients-tbody', query, 'ALL');
+        return;
+      }
+
+      if (scope === 'records') {
+        switchTab('portal');
+        if (document.getElementById('portal-records-panel').style.display !== 'none') {
+          document.getElementById('record-query-input').value = query;
+          renderInternalRecords('ALL', query);
+        }
+        return;
+      }
+
+      // Default: switch to overview and filter both products & clients
+      switchTab('overview');
+      document.getElementById('inline-client-filter').value = query;
+      renderClientsTable('inline-clients-tbody', query, 'ALL');
+
+      const prodRows = document.querySelectorAll('#overview-products-table tbody tr');
+      prodRows.forEach(row => {
+        const match = row.textContent.toLowerCase().includes(query.toLowerCase());
+        row.style.backgroundColor = match ? '#fff9d6' : '';
+      });
+    }
+
+    // =========================================================================
+    // OPERATIONS PORTAL LOGIN & INTERNAL RECORDS LOGIC
+    // =========================================================================
+    function showAuthenticatedPortal(username) {
+      document.getElementById('login-feedback').textContent = '';
+      document.getElementById('portal-login-panel').style.display = 'none';
+      document.getElementById('portal-records-panel').style.display = 'block';
+      document.getElementById('logged-in-display').textContent = username + ' (Administrator)';
+
+      const greeting = document.getElementById('user-greeting-bar');
+      greeting.replaceChildren(document.createTextNode('Signed in as ' + username + ' | '));
+      const logoutLink = document.createElement('a');
+      logoutLink.href = '#';
+      logoutLink.textContent = 'Log out';
+      logoutLink.addEventListener('click', (event) => {
+        event.preventDefault();
+        handlePortalLogout();
+      });
+      greeting.appendChild(logoutLink);
+      renderInternalRecords('ALL', '');
+    }
+
+    async function handlePortalLogin(e) {
+      e.preventDefault();
+      const user = document.getElementById('portal-user').value.trim();
+      const pass = document.getElementById('portal-pass').value;
+      const feedback = document.getElementById('login-feedback');
+
+      if (!user || !pass) {
+        feedback.textContent = 'Enter the administrator username and password.';
+        return;
+      }
+
+      feedback.textContent = 'Signing in...';
+      try {
+        const response = await fetch('api/admin-login.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ username: user, password: pass })
+        });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'Unable to sign in.');
+        document.getElementById('portal-pass').value = '';
+        showAuthenticatedPortal(result.username);
+      } catch (error) {
+        feedback.textContent = error.message || 'Unable to sign in. Please try again.';
+      }
+    }
+
+    async function handlePortalLogout() {
+      const feedback = document.getElementById('login-feedback');
+      try {
+        const response = await fetch('api/admin-logout.php', { method: 'POST' });
+        const result = await response.json();
+        if (!response.ok) throw new Error(result.error || 'Unable to sign out.');
+        document.getElementById('portal-records-panel').style.display = 'none';
+        document.getElementById('portal-login-panel').style.display = 'block';
+        document.getElementById('portal-pass').value = '';
+        document.getElementById('user-greeting-bar').textContent = 'Welcome, Guest | ';
+        const loginLink = document.createElement('a');
+        loginLink.href = '#';
+        loginLink.textContent = 'Staff Login';
+        loginLink.addEventListener('click', (event) => {
+          event.preventDefault();
+          switchTab('portal');
+        });
+        document.getElementById('user-greeting-bar').appendChild(loginLink);
+      } catch (error) {
+        feedback.textContent = error.message || 'Unable to sign out. Please try again.';
+      }
+    }
+
+    async function restoreAdminSession() {
+      try {
+        const response = await fetch('api/admin-session.php', {
+          headers: { Accept: 'application/json' }
+        });
+        const result = await response.json();
+        if (response.ok && result.authenticated) showAuthenticatedPortal(result.username);
+      } catch (error) {
+        document.getElementById('login-feedback').textContent =
+          error.message || 'Unable to verify the administrator session.';
+      }
+    }
+
+    async function renderInternalRecords(typeFilter = 'ALL', queryText = '') {
+      const tbody = document.getElementById('internal-records-tbody');
+      if (!tbody) return;
+      tbody.replaceChildren();
+      try {
+        const params = new URLSearchParams({
+          type: typeFilter,
+          q: (queryText || '').trim()
+        });
+        const response = await fetch('api/internal-records.php?' + params.toString(), {
+          headers: { Accept: 'application/json' }
+        });
+        const result = await response.json();
+        if (response.status === 401) {
+          document.getElementById('portal-records-panel').style.display = 'none';
+          document.getElementById('portal-login-panel').style.display = 'block';
+          document.getElementById('login-feedback').textContent =
+            'Your administrator session expired. Please sign in again.';
+          return;
+        }
+        if (!response.ok) throw new Error(result.error || 'Unable to load internal records.');
+
+        if (result.records.length === 0) {
+          const row = document.createElement('tr');
+          const cell = document.createElement('td');
+          cell.colSpan = 5;
+          cell.style.textAlign = 'center';
+          cell.style.color = '#666666';
+          cell.style.padding = '10px';
+          cell.textContent = 'No internal records matched your query.';
+          row.appendChild(cell);
+          tbody.appendChild(row);
+          return;
+        }
+
+        result.records.forEach((record) => {
+          const row = document.createElement('tr');
+          [record.id, record.type, record.client, record.scope, record.status].forEach((value, index) => {
+            const cell = document.createElement('td');
+            cell.textContent = value;
+            if (index === 0) {
+              const reference = document.createElement('strong');
+              reference.textContent = value;
+              cell.replaceChildren(reference);
+            }
+            row.appendChild(cell);
+          });
+          tbody.appendChild(row);
+        });
+      } catch (error) {
+        const row = document.createElement('tr');
+        const cell = document.createElement('td');
+        cell.colSpan = 5;
+        cell.textContent = error.message || 'Unable to load internal records.';
+        row.appendChild(cell);
+        tbody.appendChild(row);
+      }
+    }
+
+    function filterInternalRecords(e) {
+      if (e) e.preventDefault();
+      const typeVal = document.getElementById('record-type-filter').value;
+      const queryVal = document.getElementById('record-query-input').value;
+      renderInternalRecords(typeVal, queryVal);
+    }
+
+    // Initialize default tables on load
+    window.onload = function () {
+      renderClientsTable('inline-clients-tbody', '', 'ALL');
+      renderClientsTable('full-clients-tbody', '', 'ALL');
+      restoreAdminSession();
+    };
+  </script>
+</body>
+</html>
